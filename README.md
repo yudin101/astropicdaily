@@ -1,3 +1,9 @@
+> [!WARNING]
+> **This repository is not maintained anymore.**
+>
+> Having to see vulnerabilities notifications from Dependabot almost everyday felt not so good.<br>
+> Find the rewritten version of astropicdaily [here](https://github.com/yudin101/astropicdaily-go).
+
 # astropicdaily
 Bot that uploads the Astronomy Picture of the Day.
 
